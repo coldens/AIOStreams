@@ -10,6 +10,7 @@
     "metadata": "node scripts/generateMetadata.js",
     "build": "npm -w packages/core run build && npm -w packages/server run build && npm -w packages/frontend run build",
     "build:watch": "tsc --build --watch",
+    "build:server": "npm -w packages/core run build && npm -w packages/server run build",
     "start": "node packages/server/dist/server",
     "start:addon": "npm run start",
     "start:dev": "cross-env NODE_ENV=development tsx watch packages/server/src/server.ts",
